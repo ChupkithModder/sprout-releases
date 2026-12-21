@@ -1,31 +1,18 @@
-# Sprout — Downloads & Auto-Updating Launcher
+﻿# Sprout Releases
 
-Public download hub for **Sprout** builds and the auto-updating launcher. (Game source code is kept in a private repository.)
+Download the lightweight **Sprout Launcher** from the [latest release](https://github.com/ChupkithModder/sprout-releases/releases/latest):
 
-## Quick Start
+## Windows
+- Download **SproutLauncher.exe** and double-click it.
+- Auto-checks for updates every minute with a notification banner and only downloads changed 256 KB delta chunks (no full reinstalls on slow Wi-Fi).
 
-Download the launcher for your OS from the **[Latest Release](https://github.com/ChupkithModder/sprout-releases/releases/latest)**:
+## Linux (Debian / Ubuntu)
+- Download **SproutLauncher-Linux.py** (or SproutLauncher-Linux.sh) and run:
+  `ash
+  sudo apt install -y python3-tk libnotify-bin   # optional, for GUI & desktop notifications
+  python3 SproutLauncher-Linux.py
+  `
+- Same lightweight GUI with logo, 1-minute auto-update notifications, and HTTP Range delta patching.
 
-### Windows
-1. Put `SproutLauncher.exe` in its own folder (e.g. `Desktop\Sprout\`).
-2. Double-click `SproutLauncher.exe`. It downloads the latest `Sprout-Windows.zip` automatically, unpacks it into `game\`, and launches Sprout.
-3. Next time you run it, it updates automatically if a newer release is out.
-
-### Debian / Linux
-1. Download `SproutLauncher-Linux.sh` into its own folder:
-   ```bash
-   chmod +x SproutLauncher-Linux.sh
-   ./SproutLauncher-Linux.sh
-   ```
-2. It requires only `curl` and `tar` (`sudo apt install curl tar`). It downloads the latest `Sprout-Linux.tar.gz`, marks `Sprout.x86_64` executable, and launches the game.
-
-## Saves & Flags
-- **Saves are preserved across updates** (they live in `%USERPROFILE%\AppData\LocalLow\...` on Windows and `~/.config/unity3d/...` on Linux).
-- Launcher flags:
-  - `--check` — show installed vs latest version and exit
-  - `--force` — re-download the latest release
-  - `--no-launch` — update without launching
-  - Any other flags pass straight through to the game (e.g. `-screen-fullscreen 1`).
-
-## Playing Together
-Host via **Play together → Open my world** and share your LAN IP / room code (or join from **Nearby LAN Games**).
+## Manual Downloads
+Full Sprout-Windows.zip and Sprout-Linux.tar.gz archives remain attached to every release.
